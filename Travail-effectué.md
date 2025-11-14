@@ -22,8 +22,7 @@ Conversion de tous les champs de type VARCHAR contenant des dates en DATE.
 Déplacement de la relation Personnes–Emprunt vers Carte_bibliotheque–Emprunt (les emprunts sont associés à la carte).
 Mise à jour des cardinalités :
 Relation Emprunt–Livres passée en (1,1) et (0,1), une personne peut emprunter un seul livre, et un livre ne peut être emprunté que par une seule personne à la fois.
-Nouvelle relation Livres–Nb_exemplaires en (0,n) et (1,1), un livre peut ne pas être disponible en bibliothèque, ou exister en plusieurs exemplaires.
- *
+Nouvelle relation Livres–Nb_exemplaires en (0,n) et (1,1), un livre peut ne pas être disponible en bibliothèque, ou exister en plusieurs exemplaires.*
 <img width="1010" height="524" alt="UML_projet_POO 1" src="https://github.com/user-attachments/assets/3bbb9ac8-2314-4f3c-9899-5ec517937cc0" />
 <img width="990" height="522" alt="image (1)" src="https://github.com/user-attachments/assets/209d0576-de9f-484d-9c4c-cf852a236b3b" />
 <img width="1005" height="474" alt="image (2)" src="https://github.com/user-attachments/assets/81845eb8-6162-4f67-af1f-4bac1e3ed494" />
