@@ -12,7 +12,7 @@
 - **Création de la maquette sur Figma du schéma physique de l’application** — *Dylan et Joel*
   <img width="1391" height="364" alt="image" src="https://github.com/user-attachments/assets/6189fc8a-ee59-4b73-8b99-24aeeba78a2d" />
 - **Création du diagramme de classes UML et modification du MCD et du MLD** — *Dani et Samuel*
-- **Modification : ** — *Modifications apportées au MCD et MLD:
+- **Modification :** — *Modifications apportées au MCD et MLD:
  
 Ajout de Adresse_mail, Pseudonyme et Mot_de_passe dans la table Personnes.
 Ajout de Date_emprunte et Date_retour dans la table Emprunt pour suivre les durées et retours de livres.
