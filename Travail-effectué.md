@@ -31,3 +31,4 @@ Nouvelle relation Livres–Nb_exemplaires en (0,n) et (1,1), un livre peut ne pa
 - **Modification de la maquette figma** — *Dylan et Joel*
 
 - **Recherche sur les UseCase et les scénarios** — *Dani et Samuel*
+<img width="732" height="675" alt="image" src="https://github.com/user-attachments/assets/6a0b05dc-fbba-46c2-a7bb-7d124eeedfb5" />
