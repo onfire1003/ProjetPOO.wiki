@@ -30,5 +30,27 @@ Nouvelle relation Livres–Nb_exemplaires en (0,n) et (1,1), un livre peut ne pa
 ## Semaine 3
 - **Modification de la maquette figma** — *Dylan et Joel*
 
+Page de log in (au démarrage de l'application)
+<img width="760" height="501" alt="image" src="https://github.com/user-attachments/assets/3d13021e-868f-4949-8236-862ef5b90a1b" />
+
+Page d'acceuil
+<img width="756" height="493" alt="image" src="https://github.com/user-attachments/assets/295c85de-16b3-4c4b-90f2-4424554fa83f" />
+
+Page quand on recherche un livre en particulier dans la barre de recherche
+<img width="757" height="497" alt="image" src="https://github.com/user-attachments/assets/ac60cb36-949d-47a8-9b49-68ce45697ab7" />
+
+Page quand on clique sur le logo utilisateur (ce mets par dessus la page actuel)
+<img width="757" height="494" alt="image" src="https://github.com/user-attachments/assets/e5abe925-99ec-423b-ac73-b82f58d94cd2" />
+
+Page quand on clique sur le bouton emprunter (mettre l'ID de la carte de la personne qui veut l'emprunter)
+<img width="754" height="490" alt="image" src="https://github.com/user-attachments/assets/ab4630ac-c47d-4773-8ab8-562acb8899f1" />
+
+Après avoir mis l'ID (message de confirmation indiquant que le livre a été emprunté)
+<img width="753" height="495" alt="image" src="https://github.com/user-attachments/assets/535a121c-4c9d-4623-aa97-b4da3c1747db" />
+
+Page affichée lorsque l’on clique sur le logo du livre (affiche tous les livres qui sont actuellement empruntés)
+<img width="751" height="493" alt="image" src="https://github.com/user-attachments/assets/c595bbf4-74da-4ae8-915f-8f563e3e951f" />
+
+
 - **Recherche sur les UseCase et les scénarios** — *Dani et Samuel*
 <img width="732" height="675" alt="image" src="https://github.com/user-attachments/assets/6a0b05dc-fbba-46c2-a7bb-7d124eeedfb5" />
