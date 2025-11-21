@@ -34,6 +34,7 @@ Page de log in (au démarrage de l'application)
 <img width="760" alt="image" src="https://github.com/user-attachments/assets/3d13021e-868f-4949-8236-862ef5b90a1b" />
 
 Page d'accueil
+
 <img width="756" alt="image" src="https://github.com/user-attachments/assets/295c85de-16b3-4c4b-90f2-4424554fa83f" />
 
 Page quand on recherche un livre en particulier dans la barre de recherche
