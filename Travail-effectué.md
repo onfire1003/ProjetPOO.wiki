@@ -64,3 +64,21 @@ Page affichée lorsque l’on clique sur le logo du livre (affiche tous les livr
 
 ## Semaine 4
 - **Rien n'a été fait pour cause de grève** 
+
+## Semaine 5
+- **Recherche sur l'ORM** — *Tout le groupe*
+comment l'installer : pip install sqlalchemy
+et comment l'utiliser
+
+- **Correction du MCD et MLD** — *Dani*
+<img width="1203" height="823" alt="Capture d’écran 2025-12-03 155719" src="https://github.com/user-attachments/assets/75f1e5c9-7fde-4341-9c95-ba46916870b6" />
+<img width="1153" height="802" alt="MLD (2)" src="https://github.com/user-attachments/assets/276ae0f1-fdf1-4c43-bb8f-e43ef2e14069" />
+
+- **Création de Classe** — *Joel*
+Création des premières classe : Person, Book et Library (ont été commit)
+
+- **Création de la DB** — *Dylan*
+début de la création de la DB (a été commit)
+
+- **Création du frontend** — *Samuel*
+Début de l'interface graphique de l'application (a été commit)
