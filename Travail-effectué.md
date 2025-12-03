@@ -67,7 +67,7 @@ Page affichée lorsque l’on clique sur le logo du livre (affiche tous les livr
 
 ## Semaine 5
 - **Recherche sur l'ORM** — *Tout le groupe*  
-comment l'installer : pip install sqlalchemy
+comment l'installer : 'pip install sqlalchemy'
 et comment l'utiliser
 
 - **Correction du MCD et MLD** — *Dani*
