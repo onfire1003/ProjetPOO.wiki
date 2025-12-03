@@ -79,6 +79,7 @@ Création des premières classe : Person, Book et Library (ont été commit)
 
 - **Création de la DB** — *Dylan*  
 début de la création de la DB (a été commit)
+https://github.com/onfire1003/ProjetPOO/blob/main/Bdd_biblio.py
 
 - **Création du frontend** — *Samuel*  
 Début de l'interface graphique de l'application (a été commit)
