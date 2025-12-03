@@ -75,10 +75,10 @@ et comment l'utiliser
 <img width="1153" height="802" alt="MLD (2)" src="https://github.com/user-attachments/assets/276ae0f1-fdf1-4c43-bb8f-e43ef2e14069" />
 
 - **Création de Classe** — *Joel*
-*Création des premières classe : Person, Book et Library (ont été commit)*
+Création des premières classe : Person, Book et Library (ont été commit)
 
 - **Création de la DB** — *Dylan*
-*début de la création de la DB (a été commit)*
+début de la création de la DB (a été commit)
 
 - **Création du frontend** — *Samuel*
-*Début de l'interface graphique de l'application (a été commit)*
+Début de l'interface graphique de l'application (a été commit)
