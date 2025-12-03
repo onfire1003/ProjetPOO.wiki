@@ -82,3 +82,5 @@ début de la création de la DB (a été commit)
 
 - **Création du frontend** — *Samuel*
 Début de l'interface graphique de l'application (a été commit)
+- **Création du frontend** — *Samuel*  
+Début de l'interface graphique de l'application (a été commit)
