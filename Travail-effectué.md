@@ -63,4 +63,4 @@ Page affichée lorsque l’on clique sur le logo du livre (affiche tous les livr
 <img width="732" height="675" alt="image" src="https://github.com/user-attachments/assets/6a0b05dc-fbba-46c2-a7bb-7d124eeedfb5" />
 
 ## Semaine 4
-- **Rien n'a été fait pour cause de grève **
+- **Rien n'a été fait pour cause de grève** —  
