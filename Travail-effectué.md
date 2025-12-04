@@ -86,3 +86,4 @@ https://github.com/onfire1003/ProjetPOO/blob/main/Bdd_biblio.py
 
 - **Création du frontend** — *Samuel*  
 Début de l'interface graphique de l'application 
+https://github.com/onfire1003/ProjetPOO/blob/main/frontend.py
