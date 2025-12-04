@@ -75,15 +75,15 @@ et comment l'utiliser
 <img width="1153" height="802" alt="MLD (2)" src="https://github.com/user-attachments/assets/276ae0f1-fdf1-4c43-bb8f-e43ef2e14069" />
 
 - **Création de Classe** — *Joel*  
-Création des premières classe : Person, Book et Library 
+Création des premières classe : Person, Book et Library  
 https://github.com/onfire1003/ProjetPOO/blob/main/Person.py
 https://github.com/onfire1003/ProjetPOO/blob/main/Book.py
 https://github.com/onfire1003/ProjetPOO/blob/main/Library.py
 
 - **Création de la DB** — *Dylan*  
-début de la création de la DB 
+début de la création de la DB  
 https://github.com/onfire1003/ProjetPOO/blob/main/Bdd_biblio.py
 
 - **Création du frontend** — *Samuel*  
-Début de l'interface graphique de l'application 
+Début de l'interface graphique de l'application   
 https://github.com/onfire1003/ProjetPOO/blob/main/frontend.py
