@@ -89,7 +89,7 @@ Début de l'interface graphique de l'application
 https://github.com/onfire1003/ProjetPOO/blob/main/frontend.py
 
 ## Semaine 6
-- **Création du code pour les classes** — *Joel*  
+- **Création et améliorations du code pour les classes** — *Joel*  
 https://github.com/onfire1003/ProjetPOO/commit/c40c04874386f6cdf39008dcd9982f32444926ad
 https://github.com/onfire1003/ProjetPOO/commit/12e8e47887001b4f772bb2ea4ca4e184b70d6af8  
 et la classe library a été supprimé
