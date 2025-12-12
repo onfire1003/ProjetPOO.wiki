@@ -87,3 +87,15 @@ https://github.com/onfire1003/ProjetPOO/blob/main/Bdd_biblio.py
 - **Création du frontend** — *Samuel*  
 Début de l'interface graphique de l'application   
 https://github.com/onfire1003/ProjetPOO/blob/main/frontend.py
+
+## Semaine 6
+- **Création du code pour les classes** — *Joel*  
+https://github.com/onfire1003/ProjetPOO/commit/c40c04874386f6cdf39008dcd9982f32444926ad
+https://github.com/onfire1003/ProjetPOO/commit/12e8e47887001b4f772bb2ea4ca4e184b70d6af8
+et la classe library a été supprimé
+
+- **Amélioration de la DB** — *Dylan*  
+https://github.com/onfire1003/ProjetPOO/commit/0b0d143022e4e55c23b7e0bc58341d1ddf4f8494
+
+- **Changement du MCD et MLD** — *Dani* 
+https://github.com/onfire1003/ProjetPOO/commit/eec7c7b77754032235cd6b8eabfcb08d87b86844
