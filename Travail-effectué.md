@@ -99,3 +99,19 @@ https://github.com/onfire1003/ProjetPOO/commit/0b0d143022e4e55c23b7e0bc58341d1dd
 
 - **Changement du MCD et MLD** — *Dani* 
 https://github.com/onfire1003/ProjetPOO/commit/eec7c7b77754032235cd6b8eabfcb08d87b86844
+
+## Semaine 7
+- **Continuation de la création de la DB et création des données à insérer** — *Dylan et Joel*  
+https://github.com/onfire1003/ProjetPOO/blob/main/seed_livres.py
+https://github.com/onfire1003/ProjetPOO/blob/main/seed_clients.py
+https://github.com/onfire1003/ProjetPOO/blob/main/seed_biblio.py
+
+- **Début du frontend** — *Dani et Samuel*  
+https://github.com/onfire1003/ProjetPOO/tree/main/Frontend
+
+## Semaine 8
+- **Lier la DB au frontend** — *Dylan et Joel*
+https://github.com/onfire1003/ProjetPOO/tree/main/Frontend
+
+- **Continuation du frontend** — *Dani et Samuel*  
+https://github.com/onfire1003/ProjetPOO/tree/main/Frontend
